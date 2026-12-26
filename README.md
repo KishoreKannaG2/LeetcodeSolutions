@@ -12,4 +12,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0050-powx-n) |
+## Array
+|  |
+| ------- |
+| [0136-single-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0136-single-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
