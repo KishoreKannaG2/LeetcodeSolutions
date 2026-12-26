@@ -8,10 +8,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0509-fibonacci-number) |
 ## Array
 |  |
 | ------- |
@@ -20,4 +22,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0136-single-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
