@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0136-single-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -43,4 +44,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/1480-running-sum-of-1d-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0027-remove-element](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0027-remove-element) |
 <!---LeetCode Topics End-->
