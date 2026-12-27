@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0050-powx-n) |
+| [0189-rotate-array](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Recursion
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0136-single-number) |
+| [0189-rotate-array](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0189-rotate-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/1480-running-sum-of-1d-array) |
 ## Bit Manipulation
@@ -50,4 +52,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0027-remove-element) |
+| [0189-rotate-array](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
