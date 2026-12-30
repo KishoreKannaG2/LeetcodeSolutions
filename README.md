@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0189-rotate-array) |
+| [0380-insert-delete-getrandom-o1](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0509-fibonacci-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Recursion
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0189-rotate-array) |
+| [0380-insert-delete-getrandom-o1](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0706-design-hashmap](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0706-design-hashmap) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1441-build-an-array-with-stack-operations](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/1441-build-an-array-with-stack-operations) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0706-design-hashmap](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0706-design-hashmap) |
 ## Linked List
 |  |
@@ -74,9 +77,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0706-design-hashmap](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0706-design-hashmap) |
 ## Hash Function
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0706-design-hashmap) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
