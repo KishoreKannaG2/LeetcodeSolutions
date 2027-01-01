@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0027-remove-element) |
 | [0141-linked-list-cycle](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0141-linked-list-cycle) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0141-linked-list-cycle) |
 | [0705-design-hashset](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0706-design-hashmap) |
