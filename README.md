@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0027-remove-element) |
+| [0141-linked-list-cycle](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0680-valid-palindrome-ii) |
@@ -75,12 +76,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0141-linked-list-cycle) |
 | [0380-insert-delete-getrandom-o1](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0705-design-hashset](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0706-design-hashmap) |
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0141-linked-list-cycle) |
 | [0705-design-hashset](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0706-design-hashmap) |
 | [0876-middle-of-the-linked-list](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0876-middle-of-the-linked-list) |
@@ -117,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0004-median-of-two-sorted-arrays) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/KishoreKannaG2/LeetcodeSolutions/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
